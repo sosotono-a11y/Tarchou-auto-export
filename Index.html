@@ -1,1 +1,221 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarchoun Auto Export | Global Vehicle Export & Logistics</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: #0d0d0d;
+      color: #f5f5f5;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+    }
+
+    /* Live World Clock Bar */
+    #tae-world-clock {
+      background-color: #090909;
+      border-bottom: 1px solid #b08d57;
+      padding: 8px 12px;
+      width: 100%;
+    }
+    .tae-clock-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tae-clock-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: #151515;
+      border: 1px solid rgba(176, 141, 87, 0.4);
+      border-radius: 6px;
+      padding: 5px 12px;
+    }
+    .tae-flag { font-size: 1.25rem; line-height: 1; }
+    .tae-clock-info { display: flex; flex-direction: column; }
+    .tae-city {
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: #c59b5f;
+    }
+    .tae-time {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #ffffff;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Header & Hero */
+    header {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 1px solid rgba(176, 141, 87, 0.2);
+    }
+    .brand {
+      font-size: 1.2rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      color: #c59b5f;
+      text-transform: uppercase;
+    }
+    .cta-btn {
+      background: #c59b5f;
+      color: #0d0d0d;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    .hero {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+    .hero h1 {
+      font-size: 2.2rem;
+      color: #c59b5f;
+      margin-bottom: 12px;
+    }
+    .hero p {
+      max-width: 720px;
+      color: #d4d4d4;
+      margin-bottom: 24px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+    }
+    .card {
+      background: #141414;
+      border: 1px solid rgba(176, 141, 87, 0.3);
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .card h3 { color: #c59b5f; margin-bottom: 6px; font-size: 1rem; }
+    .card p { font-size: 0.9rem; color: #bbbbbb; margin-bottom: 0; }
+
+    @media (max-width: 600px) {
+      .tae-clock-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 6px;
+      }
+      .tae-clock-item { padding: 5px 8px; }
+      .hero h1 { font-size: 1.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <!-- START: Live World Clock Bar -->
+  <div id="tae-world-clock">
+    <div class="tae-clock-container">
+      <div class="tae-clock-item">
+        <span class="tae-flag">🇺🇸</span>
+        <div class="tae-clock-info">
+          <span class="tae-city">MIAMI, USA</span>
+          <span class="tae-time" id="time-miami">--:--:--</span>
+        </div>
+      </div>
+
+      <div class="tae-clock-item">
+        <span class="tae-flag">🇫🇷</span>
+        <div class="tae-clock-info">
+          <span class="tae-city">FRANCE</span>
+          <span class="tae-time" id="time-france">--:--:--</span>
+        </div>
+      </div>
+
+      <div class="tae-clock-item">
+        <span class="tae-flag">🇦🇪</span>
+        <div class="tae-clock-info">
+          <span class="tae-city">DUBAI, UAE</span>
+          <span class="tae-time" id="time-dubai">--:--:--</span>
+        </div>
+      </div>
+
+      <div class="tae-clock-item">
+        <span class="tae-flag">🇹🇳</span>
+        <div class="tae-clock-info">
+          <span class="tae-city">TUNISIA</span>
+          <span class="tae-time" id="time-tunisia">--:--:--</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- END: Live World Clock Bar -->
+
+  <header>
+    <div class="brand">Tarchoun Auto Export</div>
+    <a class="cta-btn" href="https://wa.me/18134463599">WhatsApp: +1 (813) 446-3599</a>
+  </header>
+
+  <main class="hero">
+    <h1>Clean-Title US Vehicles Exported Worldwide</h1>
+    <p>
+      Sourcing rust-free trucks, SUVs, Jeep Wranglers, American muscle, luxury vehicles, and motorcycles
+      from Florida for export to Tunisia, Dubai (UAE), and France via Miami, Jacksonville, and Savannah ports.
+    </p>
+    <a class="cta-btn" href="https://wa.me/18134463599">Request Export Quote</a>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Pickup & Off-Road</h3>
+        <p>Ram 1500 TRX, Toyota Tundra & Tacoma, Ford F-150, and Jeep Wrangler.</p>
+      </div>
+      <div class="card">
+        <h3>Luxury & Muscle</h3>
+        <p>Clean-title, accident-free vehicles inspected and prepared for ocean freight.</p>
+      </div>
+      <div class="card">
+        <h3>Export Ports</h3>
+        <p>Shipping from Miami, Jacksonville, and Savannah to Tunisia, UAE & France.</p>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function updateTaeClocks() {
+      const now = new Date();
+      const zones = {
+        'time-miami': { timeZone: 'America/New_York', hour12: true },
+        'time-france': { timeZone: 'Europe/Paris', hour12: false },
+        'time-dubai': { timeZone: 'Asia/Dubai', hour12: false },
+        'time-tunisia': { timeZone: 'Africa/Tunis', hour12: false }
+      };
+
+      for (const [id, opts] of Object.entries(zones)) {
+        const el = document.getElementById(id);
+        if (el) {
+          el.textContent = now.toLocaleTimeString('en-US', {
+            timeZone: opts.timeZone,
+            hour: '2-digit',
+            minute: '2-digit',
+            second: '2-digit',
+            hour12: opts.hour12
+          });
+        }
+      }
+    }
+    updateTaeClocks();
+    setInterval(updateTaeClocks, 1000);
+  </script>
+</body>
+</html>
